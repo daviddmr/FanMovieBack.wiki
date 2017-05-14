@@ -5,10 +5,10 @@
 
 
 # Get started #
-Clonar o projeto
-Criar um database com o nome de "fan_movie"
-Configurar o usuário e senha de acesso ao banco de dados no arquivo "..\FanMovieBack\src\main\resources\application.properties" nos campos "spring.datasource.username" e "spring.datasource.password"
-Executar o projeto
+1. Clonar o projeto
+1. Criar um database com o nome de "fan_movie"
+1. Configurar o usuário e senha de acesso ao banco de dados no arquivo "..\FanMovieBack\src\main\resources\application.properties" nos campos "spring.datasource.username" e "spring.datasource.password"
+1. Executar o projeto
 
 # Popular o banco de dados #
 
